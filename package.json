@@ -1,8 +1,8 @@
 {
   "name": "yu-atlas-taiwan",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "scripts": { "dev": "node server.mjs", "start": "node server.mjs", "check": "node scripts/check.mjs", "preview:bundle": "node scripts/bundle-preview.mjs", "build": "node scripts/build-pages.mjs", "check:photos": "node scripts/check-photos.mjs" },
+  "scripts": { "dev": "node server.mjs", "start": "node server.mjs", "check": "node scripts/check.mjs && node scripts/check-kaohsiung.mjs", "check:pages": "node scripts/check-pages.mjs", "preview:bundle": "node scripts/bundle-preview.mjs", "build": "node scripts/build-pages.mjs", "check:photos": "node scripts/check-photos.mjs", "check:kaohsiung-photos": "node scripts/check-kaohsiung-photos.mjs" },
   "engines": { "node": ">=18" }
 }

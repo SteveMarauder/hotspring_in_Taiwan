@@ -18,3 +18,19 @@
 | 北投水美溫泉會館 | 飯店／浴場外觀 | [SweetMe Hot Spring Resort](https://www.sweetme.com.tw/) | [原圖](https://webbox.imgix.net/images/xhaioezrnqkxtutc/884a1905-cd4c-49ad-b4c5-2cd69c5940a4.jpg?auto=format,compress&fit=crop&crop=entropy&w=1600&h=600) |
 
 照片可能反映不同拍攝時點，設施現況以館方公告為準。卡片使用 CSS 依容器裁切顯示，原圖未經本專案修改。
+
+
+## 高雄分頁（2026-12-10）
+
+以下8張照片已逐一視覺核對及瀏覽器解碼驗證。主視覺沿用月世界照片；所有圖片仍為外部載入，沒有另行打包第三方照片。
+
+| 景點 | 照片內容 | 官方來源／權利歸屬 | 原圖 |
+| --- | --- | --- | --- |
+| 田寮月世界 | 月世界泥岩山丘 | [交通部觀光署 Tourism Administration](https://jp.taiwan.net.tw/m1.aspx?id=5966&sNo=0003016) | [原圖](https://jp.taiwan.net.tw/att/1/big_scenic_spots/pic_631_5.jpg) |
+| 烏山頂泥火山 | 烏山頂泥火山泥錐 | [林業及自然保育署 Forestry and Nature Conservation Agency](https://www.forest.gov.tw/0007965) | [原圖](https://www.forest.gov.tw/Attachments/ArticlePicture/110000121/12-01%E6%B3%A5%E7%81%AB%E5%B1%B1%E4%B8%80%E8%88%AC%E4%BB%A5%E6%B3%A5%E6%BC%BF%E7%9A%84%E5%BD%A2%E5%BC%8F%E5%87%BA%E7%8F%BE,%E5%8F%88%E6%88%96%E5%A3%98%E7%A9%8D%E6%88%90%E7%82%BA%E4%B8%80%E5%80%8B%E5%9C%93%E9%8C%90%E5%BD%A2%E7%9A%84%E6%B3%A5%E5%B0%96%E9%A0%82%E3%80%82990213_110000121.jpg) |
+| 壽山珊瑚礁地形 | 壽山一帶遠眺高雄港 | [內政部國家公園署 National Park Service](https://www.taiwan.nps.gov.tw/home/zh-tw/AboutNPS/34129) | [原圖](https://www.taiwan.nps.gov.tw/upload/cmImage/2026-11-26/28f7df34-9cbd-41c6-93ca-a099c8869f6f/壽山國家自然公園_03_comp.webp) |
+| 茂林龍頭山 | 龍頭山與濁口溪空拍 | [茂林國家風景區管理處 Maolin National Scenic Area](https://theme.maolin-nsa.gov.tw/immersive/zh-tw/01/l-1-0/) | [原圖](https://theme.maolin-nsa.gov.tw/immersive/panos/l-1-0/info/01/01.jpg) |
+| 旗津與旗後山燈塔 | 旗後山上的高雄燈塔 | [交通部觀光署 Tourism Administration](https://www.taiwan.net.tw/m1.aspx?id=a12-00183&sNo=0001016) | [原圖](https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_A12-00183_3.jpg) |
+| 駁二藝術特區 | 駁二倉庫與迷你鐵道 | [高雄市政府文化局・駁二藝術特區](https://pier2.khcc.gov.tw/) | [原圖](https://pier2.khcc.gov.tw/upload/setting/MUBCURCS810049.jpg) |
+| 蓮池潭與龍虎塔 | 蓮池潭龍虎塔 | [交通部觀光署 Tourism Administration](https://www.taiwan.net.tw/m1.aspx?id=2149&sNo=0001016) | [原圖](https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_2149_15.jpg) |
+| 佛光山佛陀紀念館 | 佛陀紀念館建築與大佛 | [佛光山佛陀紀念館／交通部觀光署](https://www.taiwan.net.tw/m1.aspx?id=a12-00224&sNo=0001016) | [原圖](https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_A12-00224_15.jpg) |

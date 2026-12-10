@@ -6,6 +6,7 @@ GitHub Pages 網址：<https://stevemarauder.github.io/hotspring_in_Taiwan/>
 
 ## 功能
 
+- 新增[高雄地景與特色景點](https://stevemarauder.github.io/hotspring_in_Taiwan/zh-TW/kaohsiung/)分頁：8 個景點實景、四語旅行筆記、分類與交通篩選、中文地名複製、Google Maps 及官方來源。
 - 19 個溫泉區與 12 家飯店／浴場；互動地圖、區域示意圖、清單與條件篩選。
 - 每張卡片都有對應設施的官網實景照片，點選可查看大圖、照片來源及原圖。
 - 地點搜尋支援四語名稱；可依地區、體驗及已知成人入場預算篩選。
@@ -21,6 +22,7 @@ Node.js 18+；沒有 npm 安裝依賴。
 npm start
 npm run check
 npm run check:photos
+npm run check:kaohsiung-photos
 npm run build
 node scripts/check-pages.mjs
 ```
@@ -50,6 +52,7 @@ node server.mjs --pages
 - `dist/photos.js`：12 張官網照片、圖像類型、來源與權利人。
 - `dist/i18n.js`：四語介面與指南內容。
 - `dist/app.js`：互動與支援部署子目錄的語系路徑。
+- `dist/kaohsiung*`：高雄分頁、8 個景點資料、四語內容、外部照片及互動；四語路徑為 `/{locale}/kaohsiung/`。
 - `scripts/`：資料檢查、照片連線檢查、Pages 建置與單檔打包。
 - `docs/`：已產生的 GitHub Pages 發布內容。
 - `PHOTO_SOURCES.md`、`ASSETS.md`：照片來源與其他素材說明。
@@ -62,4 +65,6 @@ node server.mjs --pages
 
 卡片及詳情照片由飯店官方來源外部載入，不將第三方照片檔案打包進 repository，來源連結與版權歸屬不代表取得再利用授權。第三方來源可能更換網址或限制外連；失敗時提供明確提示與官方來源入口。
 
-頁首主視覺為 AI 生成的氛圍圖，不代表任何實際飯店。詳細素材資訊見 `ASSETS.md`。
+溫泉首頁主視覺為 AI 生成的氛圍圖，不代表任何實際飯店；高雄分頁主視覺為田寮月世界官方實景照片。詳細素材資訊見 `ASSETS.md`。
+
+高雄資料於 2026-12-10 查核官方來源。停留時間、交通便利分類及三組路線為編輯建議，並非票選排名或即時交通資訊；開放、票價與班次連至官方確認。

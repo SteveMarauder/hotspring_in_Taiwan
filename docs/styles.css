@@ -24,3 +24,6 @@ html[lang=en] .hero h1{letter-spacing:0;font-size:45px;line-height:1.25}html[lan
 #map.diagram-mode .leaflet-pane,#map.diagram-mode .leaflet-control-container{visibility:hidden;pointer-events:none}.diagram-area{cursor:pointer}.diagram-area:focus{outline:none}.diagram-area:focus rect{stroke:#c66b46;stroke-width:2}
 @media(max-width:650px){.hero-caption{display:block;position:absolute;right:19px;top:auto;bottom:10px;text-align:right;font-family:var(--sans);letter-spacing:0}.hero-caption>span{display:none}.hero-caption small{font-size:9px;letter-spacing:0;margin:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Destination navigation remains available on mobile. */
+nav.section-switch{display:block;background:#fff;border-bottom:1px solid #dfe5d9;font-size:14px;white-space:normal}nav.section-switch>div{max-width:1400px;margin:auto;padding:0 48px;display:flex;gap:32px;align-items:stretch}nav.section-switch a{padding:13px 0;height:auto;min-height:48px;line-height:1.5}nav.section-switch a[aria-current=page]{color:var(--green);font-weight:650;border-bottom:3px solid var(--green)}nav.section-switch a:hover{color:#9b5938}@media(max-width:650px){nav.section-switch>div{padding:0 20px;gap:26px}nav.section-switch a{font-size:14px}}

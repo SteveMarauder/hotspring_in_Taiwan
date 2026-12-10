@@ -71,6 +71,7 @@ function render({fit=false}={}){
 }
 function applyLanguage(){
  document.documentElement.lang=lang;document.title=t('title');$('#language').value=lang;
+ $('#kaohsiung-link').href=(window.YU_PREVIEW?'https://stevemarauder.github.io/hotspring_in_Taiwan/':basePath)+lang+'/kaohsiung/';
  for(const el of $$('[data-t]')){const key=el.dataset.t;if(key==='hero')el.innerHTML=t(key);else el.textContent=t(key)}
  for(const el of $$('[data-placeholder]'))el.placeholder=t(el.dataset.placeholder);
  $('#search').ariaLabel=t('searchPlaceholder');$('#area').ariaLabel=t('allAreas');$('#type').ariaLabel=t('allTypes');$('#budget').ariaLabel=t('allBudgets');$('#dialog-close').ariaLabel=t('close');$('#map-reset').ariaLabel=t('mapReset');

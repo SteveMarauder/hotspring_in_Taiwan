@@ -1,4 +1,6 @@
 window.YU_I18N={
+ homeTab:['溫泉地圖','Hot spring map','温泉マップ','온천 지도'],
+ kaohsiungTab:['高雄地景','Explore Kaohsiung','高雄を歩く','가오슝 여행'],
  photoBath:["大眾風呂實景","Public bath","大浴場の実景","대중탕 실경"],
  photoPrivate:["客房溫泉實景","In-room hot spring","客室温泉の実景","객실 온천 실경"],
  photoExterior:["飯店／浴場外觀","Property exterior","施設の外観","시설 외관"],

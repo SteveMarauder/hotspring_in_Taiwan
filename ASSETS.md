@@ -28,3 +28,8 @@ Area classification: <https://taiwanhotspring.net/SpringArea-Intro.aspx?a=50&l=1
 ## Property photographs
 
 The 12 property photographs load externally from official hotel/bathhouse sites or their official CDNs. No third-party photograph binaries are included in the repository. Each detail dialog credits the source and links to the original image and official page. Copyright remains with the respective rights holders; attribution does not imply a reuse licence or endorsement. See `PHOTO_SOURCES.md` and `dist/photos.js` for the full list. Replace external links with owner-authorised assets if stable local hosting is required.
+
+
+## 高雄分頁
+
+高雄主視覺與8張景點照片為官方網站外部圖片，並非AI生成；來源詳見 `PHOTO_SOURCES.md` 與 `dist/kaohsiung-photos.js`。未將暫存視覺核對照片放入 repository。
