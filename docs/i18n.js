@@ -41,3 +41,5 @@ window.YU_I18N={
  editorial:['編輯旅程選單・非評分排名','Editorial itinerary · not a rating','編集旅程・評価ランキングではありません','편집 여행안·평점 순위 아님'],collectionReason:['依主題與行程順序精選，點開可查看各店條件與官網。','Selected by theme and itinerary order. Open a place for conditions and official links.','テーマと旅程順で選定。施設を開くと利用条件・公式サイトをご覧いただけます。','테마·여행 순서에 따른 선정입니다. 시설을 열어 조건·공식 링크를 확인하세요.'],
  savedOnly:['只看收藏','Saved places only','保存した施設のみ','저장한 장소만'],allAreaLabel:['區域','Area','エリア','지역'],close:['關閉','Close','閉じる','닫기'],mapReset:['顯示目前結果區域','Fit current areas','表示中の地域に合わせる','현재 지역에 맞추기'],noMapPlaces:['此區尚未收錄店家，仍可查看官方區域資訊。','No properties listed here yet. Official area information is available.','施設はまだ未掲載です。公式エリア情報をご覧いただけます。','아직 등록된 시설이 없습니다. 공식 지역 정보를 확인하세요.'],title:['湯旅 YU ATLAS｜台灣溫泉地圖','YU ATLAS | Taiwan Hot Spring Guide','湯旅 YU ATLAS｜台湾温泉マップ','YU ATLAS｜대만 온천 지도']
 };
+
+Object.assign(window.YU_I18N,{homeTab:['溫泉地圖','Hot springs','温泉マップ','온천 지도'],kaohsiungTab:['高雄','Kaohsiung','高雄','가오슝'],tainanTab:['台南','Tainan','台南','타이난']});

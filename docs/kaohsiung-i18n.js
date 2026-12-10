@@ -1,4 +1,5 @@
 window.YU_KH_I18N={
+ zoomIn:['放大地圖','Zoom in','地図を拡大','지도 확대'],zoomOut:['縮小地圖','Zoom out','地図を縮小','지도 축소'],
  title:['高雄地景與特色景點｜湯旅 YU ATLAS','Kaohsiung Landscapes & Sights | YU ATLAS','高雄の地形と見どころ｜湯旅 YU ATLAS','가오슝 지형과 명소｜YU ATLAS'],
  home:['溫泉地圖','Hot spring map','温泉マップ','온천 지도'],city:['高雄地景','Explore Kaohsiung','高雄を歩く','가오슝 여행'],
  skip:['跳到景點','Skip to sights','スポットへ移動','명소로 건너뛰기'],browse:['探索景點','Explore sights','スポットを探す','명소 둘러보기'],routes:['行程靈感','Trip ideas','旅のプラン','추천 코스'],
@@ -37,3 +38,172 @@ window.YU_KH_I18N={
  creditNote:['照片為官方來源外部載入，拍攝時間與現況可能不同；權利歸原權利人所有。','Photos load from official sources; images may differ from current conditions. Rights remain with their owners.','写真は公式出典から読み込みます。現況と異なる場合があります。権利は各権利者に帰属します。','사진은 공식 출처에서 불러오며 현재 모습과 다를 수 있습니다. 권리는 원권리자에게 있습니다.'],
  checked:['官方資料查核：2026-12-10｜編輯精選，非票選排名','Official sources checked: 2026-12-10 · Editorial picks, not a voted ranking','公式情報確認：2026-12-10｜編集部の選定・投票順位ではありません','공식 자료 확인: 2026-12-10 · 편집 추천이며 투표 순위가 아닙니다']
 };
+
+Object.assign(window.YU_KH_I18N,{
+  "navKaohsiung": [
+    "高雄",
+    "Kaohsiung",
+    "高雄",
+    "가오슝"
+  ],
+  "navTainan": [
+    "台南",
+    "Tainan",
+    "台南",
+    "타이난"
+  ],
+  "navHome": [
+    "溫泉地圖",
+    "Hot springs",
+    "温泉マップ",
+    "온천 지도"
+  ],
+  "hotspring": [
+    "溫泉與泡湯",
+    "Hot springs",
+    "温泉・湯めぐり",
+    "온천·입욕"
+  ],
+  "mapTitle": [
+    "景點互動地圖",
+    "Interactive sights map",
+    "スポットのインタラクティブ地図",
+    "명소 인터랙티브 지도"
+  ],
+  "mapSub": [
+    "點圖釘看照片與介紹；數字代表鄰近景點，點選即可放大。",
+    "Tap a pin for photos and notes. Numbered groups zoom into nearby sights.",
+    "ピンを押すと写真と紹介が表示されます。数字のグループを押すと周辺スポットを拡大します。",
+    "핀을 누르면 사진과 소개가 나옵니다. 숫자 그룹을 누르면 주변 명소가 확대됩니다."
+  ],
+  "mapFit": [
+    "顯示所有篩選景點",
+    "Fit filtered sights",
+    "絞り込み中の全スポットを表示",
+    "필터된 명소 모두 보기"
+  ],
+  "mapCount": [
+    "地圖上有 {n} 個景點",
+    "{n} sights on the map",
+    "地図に{n}件のスポット",
+    "지도에 명소 {n}곳"
+  ],
+  "mapNote": [
+    "圖釘為官方景點代表位置，非登山路線或即時交通導航；市區、海岸與山區建議分開安排。",
+    "Pins mark official representative locations, not walking routes or live navigation. Plan city, coast and mountain trips separately.",
+    "ピンは公式の代表地点です。登山ルートやリアルタイム案内ではありません。市街地・海岸・山間部は別々に計画を。",
+    "핀은 공식 대표 위치이며 등산 경로나 실시간 길안내가 아닙니다. 시내·해안·산간 코스는 나누어 계획하세요."
+  ],
+  "mapUnavailable": [
+    "底圖暫時無法載入；仍可點選圖釘或卡片查看景點與導航。",
+    "The basemap is unavailable. Pins and cards still open photos, notes and navigation links.",
+    "背景地図を読み込めません。ピンやカードから写真・紹介・地図リンクを利用できます。",
+    "배경 지도를 불러올 수 없습니다. 핀과 카드로 사진·소개·길찾기 링크를 이용할 수 있습니다."
+  ],
+  "cluster": [
+    "附近 {n} 個景點，點選放大",
+    "{n} nearby sights; activate to zoom in",
+    "近くに{n}件、押すと拡大",
+    "주변 명소 {n}곳, 눌러서 확대"
+  ],
+  "locate": [
+    "地圖定位",
+    "Find on map",
+    "地図で表示",
+    "지도에서 찾기"
+  ],
+  "bathing": [
+    "泡湯方式與參考費用",
+    "Bathing options & reference rates",
+    "入浴方法と参考料金",
+    "입욕 방식과 참고 요금"
+  ],
+  "bathOfficial": [
+    "泡湯／預約官方資訊",
+    "Official bathing / booking details",
+    "入浴・予約の公式情報",
+    "공식 온천·예약 정보"
+  ],
+  "springHotels": [
+    "查看此區溫泉飯店",
+    "View this area’s spring hotels",
+    "この温泉地の宿を見る",
+    "이 지역 온천 숙소 보기"
+  ]
+});
+window.YU_KH_I18N.intro=['從泥岩惡地、海港廟宇到寶來溫泉，用9個地方探索高雄。點地圖，把想看的風景串起來。','From badlands and harbour temples to Baolai hot springs: explore nine places in Kaohsiung and find them on the map.','バッドランド、港の寺廟、宝来温泉。9つの場所と地図から、高雄の旅を組み立てましょう。','악지 지형과 항구 사원부터 바오라이 온천까지. 아홉 곳을 지도에서 찾으며 가오슝 여행을 계획하세요.'];
+
+Object.assign(window.YU_KH_I18N,{
+  "sortLabel": [
+    "排序方式",
+    "Sort by",
+    "並び順",
+    "정렬"
+  ],
+  "recommended": [
+    "初訪外國旅客推薦",
+    "First-visit recommendation",
+    "海外からの初訪問におすすめ",
+    "첫 방문 외국인 추천"
+  ],
+  "accessSort": [
+    "交通最方便優先",
+    "Easiest access first",
+    "交通の便利さを優先",
+    "교통 편의 우선"
+  ],
+  "popularSort": [
+    "熱門度參考優先",
+    "Popularity guide first",
+    "人気度参考を優先",
+    "인기도 참고 우선"
+  ],
+  "scoreTitle": [
+    "外國旅客評分",
+    "Visitor planning score",
+    "海外旅行者向け評価",
+    "외국인 여행자 평점"
+  ],
+  "overall": [
+    "綜合",
+    "Overall",
+    "総合",
+    "종합"
+  ],
+  "accessScore": [
+    "交通",
+    "Access",
+    "交通",
+    "교통"
+  ],
+  "popularScore": [
+    "熱門度參考",
+    "Popularity guide",
+    "人気度参考",
+    "인기도 참고"
+  ],
+  "scoreMethod": [
+    "評分怎麼算？",
+    "How are scores calculated?",
+    "評価の計算方法",
+    "평점 계산 방법"
+  ],
+  "scoreBasis": [
+    "以初次自由行、主要搭大眾運輸的外國旅客為情境，滿分5分。綜合＝交通便利度60%＋熱門度參考40%。分數相同時保留原編輯順序。",
+    "For first-time independent visitors mainly using public transport, out of 5. Overall = 60% access + 40% popularity guide. Ties keep the original editorial order.",
+    "初めて個人旅行で訪れ、主に公共交通を使う海外旅行者を想定。5点満点で、総合＝交通60％＋人気度参考40％。同点は元の編集順です。",
+    "처음 자유여행을 오고 주로 대중교통을 이용하는 외국인을 기준으로 5점 만점입니다. 종합=교통 60%+인기도 참고 40%. 동점은 기존 편집 순서를 유지합니다."
+  ],
+  "accessRubric": [
+    "交通：5＝軌道交通搭配步行；4＝市區公車或渡輪轉乘；3＝城外公車需排班次；2＝轉乘或最後一段不便、建議車輛；1＝需特殊交通安排。是便利度分級，不保證即時班次。",
+    "Access: 5 rail + walking; 4 city bus or ferry transfer; 3 out-of-city bus with timetable planning; 2 difficult transfers/last mile, car recommended; 1 special transport needed. These are convenience bands, not live service guarantees.",
+    "交通：5＝鉄道と徒歩、4＝市バス・フェリー乗換、3＝郊外バスの時刻調整、2＝乗換や最終区間が不便で車推奨、1＝特別な交通手配。現在の便数を保証する評価ではありません。",
+    "교통: 5=철도와 도보, 4=시내버스·페리 환승, 3=시외버스 시간표 계획, 2=환승·마지막 구간이 불편해 차량 권장, 1=특별 교통 준비 필요. 실시간 운행 보장이 아닌 편의 등급입니다."
+  ],
+  "popularRubric": [
+    "熱門度參考：依官方觀光介紹的代表性與景點辨識度，由編輯分為5＝城市／主題地標、4＝地方代表景點、3＝特定興趣景點、2＝較小眾、1＝探索型。這是編輯估計，並非實際人次、即時熱搜或Google星等；每處詳情附評分理由。",
+    "Popularity guide is an editorial estimate of landmark recognition and prominence in official tourism material: 5 city/theme icon, 4 regional highlight, 3 special-interest stop, 2 niche, 1 exploratory. It is not visitor counts, live search demand or Google ratings. Each sight includes a reason.",
+    "人気度参考は、公式観光紹介での代表性と名所の認知度に基づく編集部の推定。5＝都市・テーマの象徴、4＝地域の代表、3＝特定の関心向け、2＝小規模、1＝探索向け。実際の来訪者数・検索動向・Google評価ではありません。各詳細に理由を記載。",
+    "인기도 참고는 공식 관광 소개의 대표성과 명소 인지도를 바탕으로 한 편집 추정입니다. 5=도시·주제 상징, 4=지역 대표, 3=특정 관심 분야, 2=소수 취향, 1=탐색형. 실제 방문자 수·실시간 검색·Google 별점이 아닙니다. 상세에 이유를 제공합니다."
+  ]
+});

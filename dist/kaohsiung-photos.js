@@ -8,3 +8,5 @@ window.YU_KH_PHOTOS={
   "lotus": "https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_2149_15.jpg",
   "buddha": "https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_A12-00224_15.jpg"
 };
+
+window.YU_KH_PHOTOS.baolai='https://www.maolin-nsa.gov.tw/_api/Image/58378/?r=1746440075160';

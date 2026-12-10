@@ -34,3 +34,20 @@
 | 駁二藝術特區 | 駁二倉庫與迷你鐵道 | [高雄市政府文化局・駁二藝術特區](https://pier2.khcc.gov.tw/) | [原圖](https://pier2.khcc.gov.tw/upload/setting/MUBCURCS810049.jpg) |
 | 蓮池潭與龍虎塔 | 蓮池潭龍虎塔 | [交通部觀光署 Tourism Administration](https://www.taiwan.net.tw/m1.aspx?id=2149&sNo=0001016) | [原圖](https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_2149_15.jpg) |
 | 佛光山佛陀紀念館 | 佛陀紀念館建築與大佛 | [佛光山佛陀紀念館／交通部觀光署](https://www.taiwan.net.tw/m1.aspx?id=a12-00224&sNo=0001016) | [原圖](https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_A12-00224_15.jpg) |
+
+
+## 高雄新增溫泉與台南景點（2026-12-10）
+
+| 景點 | 實景內容 | 官方來源／權利歸屬 | 原圖 |
+| --- | --- | --- | --- |
+| 寶來花賞溫泉公園 | 寶來花賞溫泉公園泡腳池 | [茂林國家風景區管理處 Maolin National Scenic Area](https://www.maolin-nsa.gov.tw/zh-tw/attraction/49/) | [原圖](https://www.maolin-nsa.gov.tw/_api/Image/58378/?r=1746440075160) |
+| 關子嶺泥漿溫泉 | 關子嶺泥漿溫泉泡湯實景 | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/590/) | [原圖](https://www.twtainan.net/Image/43041/?r=1535944428068) |
+| 龜丹溫泉體驗池 | 龜丹溫泉私人湯屋 | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/853/) | [原圖](https://www.twtainan.net/content/images/attractions/79912/480x360_attractions-image-xpfm8v3o4kupqgu_gnaq1w.jpg) |
+| 四草綠色隧道 | 四草綠色隧道紅樹林倒影 | [台江國家公園／臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/1324/) | [原圖](https://www.twtainan.net/content/images/attractions/33195/480x360_Filedata635654926337985732.jpg) |
+| 七股鹽山 | 七股鹽山白色鹽堆 | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/471/) | [原圖](https://www.twtainan.net/content/images/attractions/13910/480x360_Filedata635525280020400966.jpg) |
+| 井仔腳瓦盤鹽田 | 井仔腳瓦盤鹽田與天空 | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/587/) | [原圖](https://www.twtainan.net/image/17362/1920x1080) |
+| 安平古堡 | 安平古堡展望台與園區 | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/671/) | [原圖](https://www.twtainan.net/content/images/attractions/17447/480x360_Filedata635593452362411551.jpg) |
+| 赤崁樓 | 赤崁樓外觀夜景（歷史照片） | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/674/) | [原圖](https://www.twtainan.net/content/images/attractions/13951/480x360_Filedata635525311757242078.jpg) |
+| 神農街 | 神農街老屋巷弄 | [臺南市政府觀光旅遊局](https://www.twtainan.net/zh-tw/attractions/detail/1351/) | [原圖](https://www.twtainan.net/content/images/attractions/17514/480x360_Filedata635593471460121095.jpg) |
+
+照片由官方網站外部載入，未將第三方圖檔上傳至repository。照片經逐一核對；歷史照片不代表當日開放狀況。

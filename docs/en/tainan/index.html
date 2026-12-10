@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#153f35"><meta name="yu-base" content="/hotspring_in_Taiwan/">
+ <meta name="description" content="Explore eight Tainan sights, Guanziling and Gueidan hot springs, with an interactive map and visitor planning scores.">
+ <title>Tainan Sights & Hot Springs | YU ATLAS</title>
+ <link rel="icon" type="image/svg+xml" href="/hotspring_in_Taiwan/assets/favicon.svg">
+ <link rel="stylesheet" href="/hotspring_in_Taiwan/assets/leaflet.css?v=78a6cbd44978"><link rel="stylesheet" href="/hotspring_in_Taiwan/styles.css?v=78a6cbd44978"><link rel="stylesheet" href="/hotspring_in_Taiwan/kaohsiung.css?v=78a6cbd44978"><link rel="stylesheet" href="/hotspring_in_Taiwan/city-map.css?v=78a6cbd44978">
+ <script defer src="/hotspring_in_Taiwan/assets/leaflet.js?v=78a6cbd44978"></script><script defer src="/hotspring_in_Taiwan/tainan-data.js?v=78a6cbd44978"></script><script defer src="/hotspring_in_Taiwan/tainan-photos.js?v=78a6cbd44978"></script><script defer src="/hotspring_in_Taiwan/kaohsiung-i18n.js?v=78a6cbd44978"></script><script defer src="/hotspring_in_Taiwan/tainan-i18n.js?v=78a6cbd44978"></script><script defer src="/hotspring_in_Taiwan/kaohsiung.js?v=78a6cbd44978"></script>
+<link rel="canonical" href="https://stevemarauder.github.io/hotspring_in_Taiwan/en/tainan/">
+<link rel="alternate" hreflang="zh-TW" href="https://stevemarauder.github.io/hotspring_in_Taiwan/zh-TW/tainan/">
+<link rel="alternate" hreflang="en" href="https://stevemarauder.github.io/hotspring_in_Taiwan/en/tainan/">
+<link rel="alternate" hreflang="ja" href="https://stevemarauder.github.io/hotspring_in_Taiwan/ja/tainan/">
+<link rel="alternate" hreflang="ko" href="https://stevemarauder.github.io/hotspring_in_Taiwan/ko/tainan/">
+<link rel="alternate" hreflang="x-default" href="https://stevemarauder.github.io/hotspring_in_Taiwan/en/tainan/">
+</head>
+<body class="kh-page">
+ <a class="skip" href="#sights" data-k="skip"></a>
+ <header class="header"><div class="header-inner">
+  <a class="brand" data-home href="/hotspring_in_Taiwan/en/" aria-label="YU ATLAS"><span class="brand-icon" aria-hidden="true">♨</span><span><strong>湯旅<span class="brand-latin">YU ATLAS</span></strong><small>TAIWAN TRAVEL NOTES</small></span></a>
+  <nav aria-label="Main"><a href="#sights" data-k="browse"></a><a href="#itineraries" data-k="routes"></a></nav>
+  <div class="header-actions"><label class="language"><select id="language" aria-label="Language"><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option></select></label></div>
+ </div></header>
+ <nav class="section-switch" aria-label="Destinations"><div><a data-home href="/hotspring_in_Taiwan/en/" data-k="navHome"></a><a data-destination="kaohsiung" href="/hotspring_in_Taiwan/en/kaohsiung/" data-k="navKaohsiung"></a><a data-destination="tainan" href="/hotspring_in_Taiwan/en/tainan/" aria-current="page" data-k="navTainan"></a></div></nav>
+ <main>
+  <section class="kh-hero" aria-labelledby="kh-title"><img id="hero-photo" alt="" width="1024" height="682" fetchpriority="high"><div class="kh-hero-shade"></div><div class="kh-hero-copy"><p class="kh-kicker" data-k="kicker"></p><h1 id="kh-title" data-k="hero"></h1><p class="kh-intro" data-k="intro"></p><a class="kh-hero-cta" href="#sights" data-k="browse"></a></div><a id="hero-credit" class="kh-hero-credit" target="_blank" rel="noopener noreferrer" data-k="heroCredit"></a></section>
+  <div class="kh-content">
+   <section id="sights" aria-labelledby="sights-title"><div class="kh-heading"><p class="kh-kicker" data-k="chapter"></p><h2 id="sights-title" data-k="heading"></h2><p data-k="sub"></p></div>
+    <div class="kh-tools"><label class="kh-search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input type="search" id="kh-search" autocomplete="off"></label><label class="kh-transport"><span data-k="transportFilter"></span><select id="kh-transport"></select></label></div>
+    <label class="kh-sort"><span data-k="sortLabel"></span><select id="kh-sort"></select></label>
+    <div id="kh-categories" class="kh-categories" role="group"></div>
+    <details class="score-method"><summary data-k="scoreMethod"></summary><p data-k="scoreBasis"></p><p data-k="accessRubric"></p><p data-k="popularRubric"></p></details>
+    <div class="kh-results"><p id="kh-count" aria-live="polite"></p><button id="kh-reset" data-k="reset" hidden></button></div>
+    <section id="city-map-panel" class="city-map-panel" aria-labelledby="city-map-title"><div class="city-map-top"><div><h2 id="city-map-title" data-k="mapTitle"></h2><p data-k="mapSub"></p></div><button id="map-fit" data-k="mapFit"></button></div><div id="city-map" role="region" tabindex="0"></div><div id="map-status" class="city-map-status" role="status" hidden></div><div class="city-map-bottom"><p id="map-count" aria-live="polite"></p><div id="map-legend" class="map-legend"></div></div><p class="city-map-note" data-k="mapNote"></p></section>
+    <div class="kh-layout"><div><div id="kh-cards" class="kh-cards"></div><div id="kh-empty" class="kh-empty" hidden><p data-k="empty"></p><button id="kh-empty-reset" data-k="reset"></button></div></div>
+     <aside id="itineraries" class="kh-itineraries" aria-labelledby="route-title"><p class="kh-kicker">A DAY WELL SPENT</p><h2 id="route-title" data-k="routeTitle"></h2><p class="kh-route-intro" data-k="routeSub"></p><article><span class="kh-route-number">01</span><h3 data-k="routeCity"></h3><p class="kh-route-steps" data-k="citySteps"></p><p data-k="cityTip"></p></article><article><span class="kh-route-number">02</span><h3 data-k="routeGeo"></h3><p class="kh-route-steps" data-k="geoSteps"></p><p data-k="geoTip"></p></article><article><span class="kh-route-number">03</span><h3 data-k="routeMountain"></h3><p data-k="mountainTip"></p></article><p class="kh-time-note" data-k="timingNote"></p></aside>
+    </div>
+   </section>
+   <section class="kh-practical"><div><p class="kh-kicker">BEFORE YOU GO</p><h2 data-k="practicalTitle"></h2></div><p data-k="practical"></p></section>
+   <p class="kh-source-note" data-k="checked"></p>
+  </div>
+ </main>
+ <footer><a data-home class="brand" href="/hotspring_in_Taiwan/en/"><span class="brand-icon" aria-hidden="true">♨</span><span><strong>湯旅<span class="brand-latin">YU ATLAS</span></strong><small>A WARMER WAY TO EXPLORE TAIWAN.</small></span></a><a data-home href="/hotspring_in_Taiwan/en/" data-k="home"></a></footer>
+ <dialog id="kh-dialog" aria-labelledby="kh-dialog-title"><button id="kh-close" class="kh-close" aria-label="Close">×</button><div id="kh-detail"></div></dialog>
+ <noscript><p class="kh-content">請啟用 JavaScript 以使用四語景點與篩選。Enable JavaScript to explore the multilingual guide.</p></noscript>
+</body></html>

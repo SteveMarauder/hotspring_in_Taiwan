@@ -14,7 +14,7 @@ http.createServer(async(req,res)=>{
     if(mount){if(pathname!==mount&&!pathname.startsWith(mount+'/')){res.writeHead(404);res.end('Not found');return;}pathname=pathname.slice(mount.length)||'/';}
     let file=path.resolve(root,'.'+pathname);
     if(file!==root&&!file.startsWith(root+path.sep)){res.writeHead(403);res.end();return;}
-    if(!pagesMode&&/^\/(?:zh-TW|en|ja|ko)\/kaohsiung\/?$/.test(pathname))file=path.join(root,'kaohsiung.html');
+    if(!pagesMode&&/^\/(?:zh-TW|en|ja|ko)\/(?:kaohsiung|tainan)\/?$/.test(pathname))file=path.join(root,pathname.includes('/tainan')?'tainan.html':'kaohsiung.html');
     else if(!pagesMode&&/^\/(?:zh-TW|en|ja|ko)?\/?$/.test(pathname)) file=path.join(root,'index.html');
     else if((await stat(file)).isDirectory())file=path.join(file,'index.html');
     const data=await readFile(file);

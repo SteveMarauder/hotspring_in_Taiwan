@@ -42,3 +42,173 @@ window.YU_KAOHSIUNG={checked:'2026-12-10',places:[
  note:['佛陀紀念館與佛光山寺為相鄰的不同園區，導航請選佛館；休館日與活動依官網。','The Buddha Museum and Fo Guang Shan Monastery are neighbouring but separate sites. Navigate to the museum and check closure dates.','仏陀紀念館と佛光山寺は隣接する別の施設です。目的地は紀念館を選び、休館日を確認してください。','불타기념관과 포광산사는 인접한 별도 구역입니다. 기념관으로 길을 찾고 휴관일을 확인하세요.'],
  chinese:'佛光山佛陀紀念館｜高雄市大樹區統嶺路1號',query:'佛光山佛陀紀念館',source:'https://www.fgsbmc.org.tw/tw/visit-main.aspx',extra:'https://www.fgsbmc.org.tw/tw/public-service.aspx',photoSource:'https://www.taiwan.net.tw/m1.aspx?id=a12-00224&sNo=0001016',credit:'佛光山佛陀紀念館／交通部觀光署',caption:['佛陀紀念館建築與大佛','Buddha Museum buildings & seated Buddha','仏陀紀念館の建物と大仏','불타기념관 건축과 대불']}
 ]};
+
+Object.assign(window.YU_KAOHSIUNG,{slug:'kaohsiung',cityName:'高雄',heroId:'moon',categories:['all','nature','harbour','culture','hotspring']});
+const khCoordinates={"moon":[22.885845,120.38996],"mud":[22.79612555392587,120.40595543989646],"cijin":[22.615459,120.26495],"pier":[22.620005,120.2816],"lotus":[22.678695,120.29691],"buddha":[22.75562,120.44524],"baolai":[23.1073948125782,120.70347189903259],"shoushan":[22.626081,120.27252],"maolin":[22.9095403,120.6894681]};
+const khCoordinateSources={"moon":"https://jp.taiwan.net.tw/m1.aspx?id=5966&sNo=0003016","mud":"https://www.forest.gov.tw/0007965","cijin":"https://www.taiwan.net.tw/m1.aspx?id=a12-00183&sNo=0001016","pier":"https://www.taiwan.net.tw/m1.aspx?id=a12-00229&sNo=0001016","lotus":"https://www.taiwan.net.tw/m1.aspx?id=2149&sNo=0001016","buddha":"https://www.taiwan.net.tw/m1.aspx?id=a12-00224&sNo=0001016","shoushan":"https://www.taiwan.net.tw/m1.aspx?id=20&sNo=0001016","maolin":"https://www.maolin-nsa.gov.tw/zh-tw/attraction/62/"};
+for(const p of window.YU_KAOHSIUNG.places){[p.lat,p.lng]=khCoordinates[p.id];p.coordinateSource=khCoordinateSources[p.id]}
+Object.assign(window.YU_KAOHSIUNG.places.find(p=>p.id==='shoushan'),{query:'壽山國家自然公園遊客中心',chinese:'壽山國家自然公園遊客中心｜高雄市鼓山區萬壽路301號',mapNote:['地圖標記為遊客中心，山區步道請依官方開放資訊另行選擇。','The pin marks the visitor centre. Choose an open mountain trail separately using official guidance.','地図のピンはビジターセンターです。山の歩道は公式の開放情報を確認して選んでください。','지도 핀은 방문자센터입니다. 산길은 공식 개방 정보를 확인해 별도로 선택하세요.']});
+
+window.YU_KAOHSIUNG.places.push({
+  "id": "baolai",
+  "category": "hotspring",
+  "transit": false,
+  "time": "2–3",
+  "lat": 23.1073948125782,
+  "lng": 120.70347189903259,
+  "coordinateSource": "https://www.maolin-nsa.gov.tw/zh-tw/attraction/49/",
+  "name": [
+    "寶來花賞溫泉公園",
+    "Baolai Flower & Hot Spring Park",
+    "宝来花賞温泉公園",
+    "바오라이 화상 온천공원"
+  ],
+  "district": [
+    "六龜・寶來",
+    "Liugui · Baolai",
+    "六亀・宝来",
+    "류구이 · 바오라이"
+  ],
+  "tag": [
+    "山林足湯與泡湯",
+    "Mountain hot springs",
+    "山あいの足湯と温泉",
+    "산속 족욕과 온천"
+  ],
+  "desc": [
+    "在寶來山林間泡足湯，或依營運方案體驗大眾SPA池。把高雄之旅留一段給溫泉。",
+    "Enjoy an outdoor foot soak in Baolai’s hills, or choose an available public spa session. Leave time for a warm pause.",
+    "宝来の山あいで屋外の足湯を。営業プランに合わせて大衆SPAも楽しめます。高雄の旅に温泉のひとときを。",
+    "바오라이 산속에서 야외 족욕을 즐기거나 운영 프로그램에 맞춰 대중 스파를 이용하세요. 가오슝 여행에 온천을 더해 보세요."
+  ],
+  "transport": [
+    "建議安排車輛，從市區往返需另留交通時間；可規劃六龜溫泉一日或住宿行程。",
+    "Arrange a car and allow extra travel time from the city. Plan a Liugui hot-spring day or overnight stay.",
+    "車を手配し、市街地との往復時間を別に確保。六亀で温泉の日帰りや宿泊旅行を計画しましょう。",
+    "차량을 준비하고 시내 왕복 시간을 따로 확보하세요. 류구이 온천 당일 또는 숙박 코스로 계획해 보세요."
+  ],
+  "note": [
+    "足湯與大眾池為不同體驗；請確認當日開放、泳裝規定及票價，避免以公園入場等同全設施使用。",
+    "Foot baths and public pools are different experiences. Confirm access, swimwear rules and ticket coverage before visiting.",
+    "足湯と大衆浴場は別の体験です。当日の営業・水着規定・チケットの対象施設を確認してください。",
+    "족욕과 대중탕은 별도 체험입니다. 당일 운영·수영복 규정·입장권 이용 범위를 확인하세요."
+  ],
+  "bathing": [
+    "可體驗戶外足湯；大眾SPA池依現場營運開放。",
+    "Outdoor foot baths are offered; public spa access follows the current operating plan.",
+    "屋外の足湯を体験できます。大衆SPAは当日の営業に準じます。",
+    "야외 족욕을 체험할 수 있습니다. 대중 스파 이용은 당일 운영에 따릅니다."
+  ],
+  "price": [
+    "票價依足湯／SPA方案，請查營運官網",
+    "Rates vary by foot-bath / spa option; check the operator",
+    "足湯・SPA別の料金は運営公式サイトで確認",
+    "족욕·스파별 요금은 운영 공식 사이트 확인"
+  ],
+  "chinese": "寶來花賞溫泉公園｜高雄市六龜區寶來二巷（寶來國中後方）",
+  "query": "寶來花賞溫泉公園",
+  "source": "https://www.maolin-nsa.gov.tw/zh-tw/attraction/49/",
+  "bathUrl": "https://www.spa-grand.com.tw/",
+
+  "credit": "茂林國家風景區管理處 Maolin National Scenic Area",
+  "caption": [
+    "寶來花賞溫泉公園泡腳池",
+    "Foot-bath pools at Baolai Flower & Hot Spring Park",
+    "宝来花賞温泉公園の足湯",
+    "바오라이 화상 온천공원 족욕탕"
+  ]
+});
+
+const kaohsiungRatings={
+  "moon": [
+    2,
+    4,
+    [
+      "惡地地標辨識度高，但公車班次需預先規劃，安排車輛較方便。",
+      "Recognisable badlands scenery, but bus times need planning; a car makes the visit easier.",
+      "特徴的なバッドランドですが、バスの事前計画が必要で車が便利です。",
+      "대표적인 악지 풍경이지만 버스 시간을 미리 계획해야 하므로 차량이 편리합니다."
+    ]
+  ],
+  "mud": [
+    2,
+    3,
+    [
+      "泥火山適合地質愛好者，最後一段交通與入園登記提高初訪門檻。",
+      "A rewarding geology stop, with last-mile transport and entry registration to arrange.",
+      "地形好きに向く場所です。最終区間の交通と入園登録を事前に手配しましょう。",
+      "지형 탐방에 좋지만 마지막 구간 교통과 입장 등록을 준비해야 합니다."
+    ]
+  ],
+  "shoushan": [
+    3,
+    4,
+    [
+      "城市旁的自然地標，需先選步道與登山口，再安排公車或計程車。",
+      "A city-side natural landmark; choose a trailhead before arranging bus or taxi access.",
+      "街に隣接する自然の名所。登山口を選んでからバスやタクシーを計画します。",
+      "도시 옆 자연 명소지만 등산로 입구를 정한 뒤 버스나 택시를 계획해야 합니다."
+    ]
+  ],
+  "maolin": [
+    2,
+    3,
+    [
+      "環流丘景觀有特色，但離市區較遠，建議安排車輛與完整一天。",
+      "Distinctive river-meander scenery, with a car and a separate day recommended.",
+      "川の地形が魅力ですが、市街から離れるため車と一日分の予定がおすすめです。",
+      "곡류 지형이 매력적이지만 시내에서 멀어 차량과 별도 하루를 권합니다."
+    ]
+  ],
+  "cijin": [
+    4,
+    5,
+    [
+      "港都代表性行程，捷運加渡輪可達，但需候船與上坡步行。",
+      "A signature harbour visit reached by MRT and ferry, with queues and an uphill walk.",
+      "高雄を代表する港の旅。MRTとフェリーで行けますが、待ち時間と坂道があります。",
+      "대표적인 항구 코스로 MRT와 페리로 갈 수 있지만 대기와 오르막이 있습니다."
+    ]
+  ],
+  "pier": [
+    5,
+    5,
+    [
+      "捷運與輕軌搭配步行可達，也是高雄代表性的藝術與港灣景點。",
+      "MRT and LRT access plus walking, with a strong place in Kaohsiung’s harbour-and-art identity.",
+      "MRT・LRTと徒歩で行ける、高雄を代表する港とアートのスポットです。",
+      "MRT·경전철과 도보로 가기 편한 가오슝의 대표 항구·예술 명소입니다."
+    ]
+  ],
+  "lotus": [
+    4,
+    5,
+    [
+      "龍虎塔是高雄鮮明地標，捷運轉公車後步行即可，但需確認班次。",
+      "The pagodas are a distinctive landmark; MRT plus bus and walking works with timetable planning.",
+      "龍虎塔は印象的な名所。MRTからバスと徒歩で行けますが、便の確認が必要です。",
+      "용호탑은 상징적인 명소이며 MRT·버스·도보로 갈 수 있지만 시간표 확인이 필요합니다."
+    ]
+  ],
+  "buddha": [
+    3,
+    5,
+    [
+      "建築辨識度高，可從左營查詢巴士，但位於市區外並需留回程時間。",
+      "Highly recognisable architecture with buses from Zuoying; allow extra out-of-city travel time.",
+      "特徴的な建築の名所。左営からバスを利用できますが、市街外への移動時間が必要です。",
+      "상징적인 건축 명소이며 쭤잉에서 버스가 있지만 시외 이동과 귀가 시간을 확보해야 합니다."
+    ]
+  ],
+  "baolai": [
+    2,
+    4,
+    [
+      "高雄代表溫泉區之一，適合專程泡湯；山區交通建議預約車輛。",
+      "A representative Kaohsiung spring area, best given a dedicated trip with transport arranged.",
+      "高雄を代表する温泉地の一つ。温泉の日を設け、山間部の交通を手配するのがおすすめです。",
+      "가오슝의 대표 온천 지역으로 온천 전용 일정을 정하고 산간 교통을 준비하는 편이 좋습니다."
+    ]
+  ]
+};
+for(const p of window.YU_KAOHSIUNG.places){const[a,popular,reason]=kaohsiungRatings[p.id];p.rating={access:a,popularity:popular,reason};}
